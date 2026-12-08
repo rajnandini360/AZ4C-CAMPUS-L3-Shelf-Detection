@@ -1,0 +1,4 @@
+numpy
+Pillow
+pytest
+onnxruntime==1.32.0
